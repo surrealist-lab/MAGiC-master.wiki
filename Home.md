@@ -1,6 +1,6 @@
-**INSTALLATION**
 
-## For end-users
+
+## INSTALLATION
 
 (The operating system must be Windows 7 or higher!!)
 Installation steps are as follows: 
